@@ -466,9 +466,9 @@ const SelectedWorks = forwardRef<SelectedWorksHandle, {}>((props, ref) => {
             <span className="wk-dim-3">Ready to Scale</span>
           </div>
           <p className="wk-corner wk-corner--l">
-            Engineering <b>Visions</b> to Reality
+            Turning <b>Client Problems</b> into Shipped Products
           </p>
-          <p className="wk-corner wk-corner--r">github.com/pudhinhb</p>
+          <p className="wk-corner wk-corner--r">pudhin.online &middot; github.com/pudhinhb</p>
         </div>
 
         <div ref={scrollerRef} className="wk-scroll">
@@ -498,7 +498,7 @@ const SelectedWorks = forwardRef<SelectedWorksHandle, {}>((props, ref) => {
                     <path d="M32 4.5 39.5 12 32 19.5" />
                     <path d="M25.5 3.5 18.5 20.5" />
                   </svg>
-                  <b>Pudhinraj H B</b>&nbsp;Works
+                  <b>H B Pudhinraj</b>&nbsp;Works
                 </span>
                 <button
                   ref={backBtnRef}
@@ -530,7 +530,7 @@ const SelectedWorks = forwardRef<SelectedWorksHandle, {}>((props, ref) => {
                       <sup>&reg;</sup>
                     </h2>
                     <p className="wk-sub">
-                      {pad2(projects.length)} Production Apps &middot; Scroll or Use
+                      {pad2(projects.length)} Shipped Products &amp; AI Systems &middot; Scroll or Use
                       Controls Below
                     </p>
                     <button
@@ -628,8 +628,8 @@ const SelectedWorks = forwardRef<SelectedWorksHandle, {}>((props, ref) => {
                         color: "rgba(255,255,255,0.7)",
                       }}
                     >
-                      Ready to architect intelligent, high-performance mobile systems for
-                      your team.
+                      Ready to bring end-to-end ownership as a Founding or Forward Deployed
+                      Engineer on your team.
                     </p>
                     <div style={{ display: "flex", gap: "12px", justifyContent: "center", flexWrap: "wrap", marginTop: "3.5svh" }}>
                       <a

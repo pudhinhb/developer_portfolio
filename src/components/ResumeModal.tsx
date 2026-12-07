@@ -64,10 +64,10 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
             </div>
             <div>
               <h2 id="resume-modal-title" className="resume-modal-title">
-                Pudhinraj H B <span className="resume-modal-title-dim">— Resume</span>
+                H B Pudhinraj <span className="resume-modal-title-dim">— Resume</span>
               </h2>
               <p className="resume-modal-subtitle">
-                AI & Flutter Software Engineer • iOS & Android
+                Founding Engineer • Forward Deployed Engineer • Flutter &amp; AI Developer
               </p>
             </div>
           </div>

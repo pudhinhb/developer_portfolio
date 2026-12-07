@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100%" height="100%">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#051014" />
+      <stop offset="50%" stop-color="#081a22" />
+      <stop offset="100%" stop-color="#03080b" />
+    </linearGradient>
+    <linearGradient id="cyanGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00d2d3" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#0abde3" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="cyanAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00d2d3" />
+      <stop offset="100%" stop-color="#48dbfb" />
+    </linearGradient>
+    <linearGradient id="pCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d2530" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#07151c" stop-opacity="0.98" />
+    </linearGradient>
+    <filter id="pshadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="24" stdDeviation="30" flood-color="#000000" flood-opacity="0.85" />
+      <feDropShadow dx="0" dy="0" stdDeviation="22" flood-color="#00d2d3" flood-opacity="0.22" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#pbg)" />
+  <circle cx="600" cy="400" r="340" fill="url(#cyanGlow)" filter="blur(60px)" />
+
+  <g stroke="#112f3d" stroke-width="1" opacity="0.45">
+    <line x1="120" y1="0" x2="120" y2="800" />
+    <line x1="320" y1="0" x2="320" y2="800" />
+    <line x1="880" y1="0" x2="880" y2="800" />
+    <line x1="1080" y1="0" x2="1080" y2="800" />
+    <line x1="0" y1="200" x2="1200" y2="200" />
+    <line x1="0" y1="400" x2="1200" y2="400" />
+    <line x1="0" y1="600" x2="1200" y2="600" />
+  </g>
+
+  <!-- Left Metrics -->
+  <g transform="translate(100, 180)">
+    <rect width="270" height="96" rx="16" fill="#091b24" stroke="#163e4f" stroke-width="1.5" />
+    <text x="24" y="38" fill="#00d2d3" font-family="Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">INTERACTION MODE</text>
+    <text x="24" y="72" fill="#ffffff" font-family="Anton, sans-serif" font-size="28">REAL-TIME VOICE</text>
+
+    <rect y="120" width="270" height="96" rx="16" fill="#091b24" stroke="#163e4f" stroke-width="1.5" />
+    <text x="24" y="158" fill="#00e676" font-family="Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">CONVERSATION ENGINE</text>
+    <text x="24" y="192" fill="#ffffff" font-family="Anton, sans-serif" font-size="28">NATURAL TURN-TAKING</text>
+
+    <rect y="240" width="270" height="96" rx="16" fill="#091b24" stroke="#163e4f" stroke-width="1.5" />
+    <text x="24" y="278" fill="#48dbfb" font-family="Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">AUDIO PIPELINE</text>
+    <text x="24" y="312" fill="#ffffff" font-family="Anton, sans-serif" font-size="28">DUPLEX STREAMING</text>
+  </g>
+
+  <!-- Center Voice Agent Mockup -->
+  <g transform="translate(420, 60)" filter="url(#pshadow)">
+    <rect width="360" height="680" rx="44" fill="#061218" stroke="#1b4d61" stroke-width="3" />
+    <rect x="10" y="10" width="340" height="660" rx="36" fill="#081820" />
+    <rect x="125" y="22" width="110" height="26" rx="13" fill="#03090d" />
+
+    <g transform="translate(24, 72)">
+      <rect width="32" height="32" rx="8" fill="url(#cyanAccent)" />
+      <circle cx="16" cy="16" r="7" fill="none" stroke="#041217" stroke-width="2.5" />
+      <text x="44" y="22" fill="#ffffff" font-family="Inter, sans-serif" font-size="17" font-weight="800">PersonaPlex</text>
+      <text x="234" y="21" fill="#00e676" font-family="Inter, sans-serif" font-size="11" font-weight="700">● LISTENING</text>
+    </g>
+
+    <!-- Live Neural Orb & Waveform -->
+    <g transform="translate(30, 130)">
+      <rect width="300" height="240" rx="24" fill="url(#pCard)" stroke="#1a4a5e" stroke-width="1.5" />
+      <circle cx="150" cy="98" r="56" fill="#0c2e3b" stroke="#00d2d3" stroke-width="2" stroke-dasharray="6,4" />
+      <circle cx="150" cy="98" r="38" fill="url(#cyanAccent)" opacity="0.25" />
+      <circle cx="150" cy="98" r="22" fill="url(#cyanAccent)" />
+
+      <!-- Waveform bars -->
+      <g fill="#48dbfb" transform="translate(54, 174)">
+        <rect x="0" y="14" width="6" height="16" rx="3" />
+        <rect x="14" y="6" width="6" height="32" rx="3" />
+        <rect x="28" y="0" width="6" height="44" rx="3" />
+        <rect x="42" y="10" width="6" height="24" rx="3" />
+        <rect x="56" y="2" width="6" height="40" rx="3" />
+        <rect x="70" y="12" width="6" height="20" rx="3" />
+        <rect x="84" y="0" width="6" height="44" rx="3" />
+        <rect x="98" y="8" width="6" height="28" rx="3" />
+        <rect x="112" y="3" width="6" height="38" rx="3" />
+        <rect x="126" y="11" width="6" height="22" rx="3" />
+        <rect x="140" y="4" width="6" height="36" rx="3" />
+        <rect x="154" y="10" width="6" height="24" rx="3" />
+        <rect x="168" y="6" width="6" height="32" rx="3" />
+        <rect x="182" y="14" width="6" height="16" rx="3" />
+      </g>
+    </g>
+
+    <!-- Live Transcript Bubbles -->
+    <g transform="translate(30, 392)">
+      <rect width="300" height="84" rx="18" fill="#0c222d" stroke="#184354" stroke-width="1" />
+      <text x="18" y="26" fill="#48dbfb" font-family="Inter, sans-serif" font-size="11" font-weight="700">VOICE AGENT · LIVE RESPONSE</text>
+      <text x="18" y="50" fill="#e2f3f7" font-family="Inter, sans-serif" font-size="13">“Got it — let’s walk through your</text>
+      <text x="18" y="69" fill="#e2f3f7" font-family="Inter, sans-serif" font-size="13">deployment checklist in real time.”</text>
+    </g>
+
+    <g transform="translate(30, 492)">
+      <rect width="300" height="70" rx="18" fill="#091a22" stroke="#143746" stroke-width="1" />
+      <text x="18" y="26" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11" font-weight="700">INTERRUPTIBLE · CONTEXT AWARE</text>
+      <text x="18" y="49" fill="#00d2d3" font-family="Inter, sans-serif" font-size="13" font-weight="600">✓ Natural prosody &amp; instant barge-in</text>
+    </g>
+  </g>
+
+  <!-- Right Capability Cards -->
+  <g transform="translate(830, 220)">
+    <rect width="270" height="110" rx="16" fill="#091b24" stroke="#163e4f" stroke-width="1.5" />
+    <text x="24" y="38" fill="#00d2d3" font-family="Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">VOICE AI AGENT</text>
+    <text x="24" y="66" fill="#ffffff" font-family="Inter, sans-serif" font-size="16" font-weight="700">Conversational Persona</text>
+    <text x="24" y="88" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">Low-latency voice synthesis</text>
+
+    <rect y="134" width="270" height="110" rx="16" fill="#091b24" stroke="#163e4f" stroke-width="1.5" />
+    <text x="24" y="172" fill="#00e676" font-family="Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">AGENTIC MEMORY</text>
+    <text x="24" y="200" fill="#ffffff" font-family="Inter, sans-serif" font-size="16" font-weight="700">Multi-Turn Context</text>
+    <text x="24" y="222" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">Fluid human-like dialogue</text>
+  </g>
+</svg>

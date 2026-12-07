@@ -3196,7 +3196,7 @@ a[href*="spline"],
 
 .ed-pin {
   position: relative;
-  height: 420vh;              /* room for 17 reveals + a settling beat */
+  height: 470vh;              /* room for 30 reveals + a settling beat */
 }
 
 .ed-stage {

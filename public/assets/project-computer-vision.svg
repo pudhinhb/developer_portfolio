@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cvbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14070b" />
+      <stop offset="50%" stop-color="#1f0b12" />
+      <stop offset="100%" stop-color="#0a0306" />
+    </linearGradient>
+    <linearGradient id="roseGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff6b81" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#ff4757" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="roseAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff4757" />
+      <stop offset="100%" stop-color="#ff6b81" />
+    </linearGradient>
+    <filter id="cvshadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="24" stdDeviation="30" flood-color="#000000" flood-opacity="0.85" />
+      <feDropShadow dx="0" dy="0" stdDeviation="22" flood-color="#ff4757" flood-opacity="0.24" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#cvbg)" />
+  <circle cx="600" cy="400" r="350" fill="url(#roseGlow)" filter="blur(60px)" />
+
+  <g stroke="#361420" stroke-width="1" opacity="0.45">
+    <line x1="120" y1="0" x2="120" y2="800" />
+    <line x1="320" y1="0" x2="320" y2="800" />
+    <line x1="880" y1="0" x2="880" y2="800" />
+    <line x1="1080" y1="0" x2="1080" y2="800" />
+    <line x1="0" y1="200" x2="1200" y2="200" />
+    <line x1="0" y1="400" x2="1200" y2="400" />
+    <line x1="0" y1="600" x2="1200" y2="600" />
+  </g>
+
+  <!-- Main Vision HUD Frame -->
+  <g transform="translate(140, 110)" filter="url(#cvshadow)">
+    <rect width="920" height="580" rx="28" fill="#12070c" stroke="#4d1c2c" stroke-width="2.5" />
+    <rect x="20" y="20" width="880" height="540" rx="20" fill="#170a10" />
+
+    <!-- Top Bar -->
+    <g transform="translate(44, 46)">
+      <rect width="30" height="30" rx="7" fill="url(#roseAccent)" />
+      <text x="44" y="21" fill="#ffffff" font-family="Inter, sans-serif" font-size="18" font-weight="800">YOLO Vision &amp; Biometric Pipeline</text>
+      <text x="690" y="21" fill="#00e676" font-family="Inter, sans-serif" font-size="12" font-weight="700">● INFERENCE ACTIVE</text>
+    </g>
+
+    <!-- Panel 1: Face Detection -->
+    <g transform="translate(44, 104)">
+      <rect width="260" height="420" rx="18" fill="#1f0d15" stroke="#451929" stroke-width="1.5" />
+      <text x="20" y="34" fill="#ff6b81" font-family="Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">01 · YOLO FACE DETECTION</text>
+      <rect x="34" y="68" width="192" height="210" rx="12" fill="#14070d" stroke="#00e676" stroke-width="2" stroke-dasharray="8,4" />
+      <rect x="34" y="48" width="128" height="22" rx="5" fill="#00e676" />
+      <text x="42" y="63" fill="#04140a" font-family="Inter, sans-serif" font-size="11" font-weight="800">FACE · 99.2% CONF</text>
+      <circle cx="130" cy="148" r="38" fill="none" stroke="#ff6b81" stroke-width="2" />
+      <circle cx="116" cy="140" r="3.5" fill="#00e676" />
+      <circle cx="144" cy="140" r="3.5" fill="#00e676" />
+      <path d="M118 160q12 10 24 0" stroke="#00e676" stroke-width="2" fill="none" />
+      <text x="20" y="324" fill="#ffffff" font-family="Anton, sans-serif" font-size="26">REAL-TIME BBOX</text>
+      <text x="20" y="354" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="13">Multi-face landmark tracking</text>
+      <text x="20" y="376" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="13">&amp; identity verification</text>
+    </g>
+
+    <!-- Panel 2: Fire & Smoke Detection -->
+    <g transform="translate(330, 104)">
+      <rect width="260" height="420" rx="18" fill="#1f0d15" stroke="#451929" stroke-width="1.5" />
+      <text x="20" y="34" fill="#ffa502" font-family="Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">02 · FIRE / SMOKE YOLO</text>
+      <rect x="34" y="68" width="192" height="210" rx="12" fill="#14070d" stroke="#ffa502" stroke-width="2" stroke-dasharray="8,4" />
+      <rect x="34" y="48" width="142" height="22" rx="5" fill="#ffa502" />
+      <text x="42" y="63" fill="#1c0f00" font-family="Inter, sans-serif" font-size="11" font-weight="800">HAZARD · FIRE / SMOKE</text>
+      <path d="M130 112c16 24 34 38 34 64a34 34 0 0 1-68 0c0-26 18-40 34-64z" fill="#ff4757" opacity="0.85" />
+      <path d="M130 142c9 14 18 22 18 36a18 18 0 0 1-36 0c0-14 9-22 18-36z" fill="#ffa502" />
+      <text x="20" y="324" fill="#ffffff" font-family="Anton, sans-serif" font-size="26">HAZARD ALERTS</text>
+      <text x="20" y="354" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="13">Early smoke plume &amp; flame</text>
+      <text x="20" y="376" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="13">detection under harsh lighting</text>
+    </g>
+
+    <!-- Panel 3: Fingerprint Verification -->
+    <g transform="translate(616, 104)">
+      <rect width="260" height="420" rx="18" fill="#1f0d15" stroke="#451929" stroke-width="1.5" />
+      <text x="20" y="34" fill="#00e676" font-family="Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">03 · BIOMETRIC AUTH</text>
+      <rect x="34" y="68" width="192" height="210" rx="12" fill="#14070d" stroke="#ff6b81" stroke-width="1.5" />
+      <g transform="translate(130, 172)" fill="none" stroke="#ff6b81" stroke-width="2.5" stroke-linecap="round">
+        <path d="M-36 10a36 36 0 0 1 72 0" />
+        <path d="M-26 16a26 26 0 0 1 52 0" />
+        <path d="M-16 22a16 16 0 0 1 32 0" />
+        <path d="M-6 26a6 6 0 0 1 12 0" stroke="#00e676" />
+        <line x1="0" y1="0" x2="0" y2="30" stroke="#00e676" />
+      </g>
+      <text x="20" y="324" fill="#ffffff" font-family="Anton, sans-serif" font-size="26">FINGERPRINT MATCH</text>
+      <text x="20" y="354" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="13">Minutiae feature matching</text>
+      <text x="20" y="376" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="13">&amp; hardware biometric sync</text>
+    </g>
+  </g>
+</svg>

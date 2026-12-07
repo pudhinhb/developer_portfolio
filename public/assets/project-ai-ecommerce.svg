@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ecbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#120d05" />
+      <stop offset="50%" stop-color="#1e1508" />
+      <stop offset="100%" stop-color="#090602" />
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#feca57" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#ff9f43" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff9f43" />
+      <stop offset="100%" stop-color="#feca57" />
+    </linearGradient>
+    <filter id="ecshadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="24" stdDeviation="30" flood-color="#000000" flood-opacity="0.85" />
+      <feDropShadow dx="0" dy="0" stdDeviation="22" flood-color="#feca57" flood-opacity="0.22" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#ecbg)" />
+  <circle cx="600" cy="400" r="340" fill="url(#goldGlow)" filter="blur(60px)" />
+
+  <g stroke="#362812" stroke-width="1" opacity="0.45">
+    <line x1="120" y1="0" x2="120" y2="800" />
+    <line x1="320" y1="0" x2="320" y2="800" />
+    <line x1="880" y1="0" x2="880" y2="800" />
+    <line x1="1080" y1="0" x2="1080" y2="800" />
+    <line x1="0" y1="200" x2="1200" y2="200" />
+    <line x1="0" y1="400" x2="1200" y2="400" />
+    <line x1="0" y1="600" x2="1200" y2="600" />
+  </g>
+
+  <!-- Left Feature Highlights -->
+  <g transform="translate(100, 180)">
+    <rect width="270" height="96" rx="16" fill="#1c1408" stroke="#473314" stroke-width="1.5" />
+    <text x="24" y="38" fill="#feca57" font-family="Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">GENERATIVE COMMERCE</text>
+    <text x="24" y="72" fill="#ffffff" font-family="Anton, sans-serif" font-size="28">VIRTUAL TRY-ON</text>
+
+    <rect y="120" width="270" height="96" rx="16" fill="#1c1408" stroke="#473314" stroke-width="1.5" />
+    <text x="24" y="158" fill="#00e676" font-family="Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">SMART DISCOVERY</text>
+    <text x="24" y="192" fill="#ffffff" font-family="Anton, sans-serif" font-size="28">AI SHOPPING</text>
+
+    <rect y="240" width="270" height="96" rx="16" fill="#1c1408" stroke="#473314" stroke-width="1.5" />
+    <text x="24" y="278" fill="#ff9f43" font-family="Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">FIT INTELLIGENCE</text>
+    <text x="24" y="312" fill="#ffffff" font-family="Anton, sans-serif" font-size="28">PERSONALIZED FIT</text>
+  </g>
+
+  <!-- Center Mobile Virtual Try-On Mockup -->
+  <g transform="translate(420, 60)" filter="url(#ecshadow)">
+    <rect width="360" height="680" rx="44" fill="#120c05" stroke="#523b17" stroke-width="3" />
+    <rect x="10" y="10" width="340" height="660" rx="36" fill="#171007" />
+    <rect x="125" y="22" width="110" height="26" rx="13" fill="#080502" />
+
+    <g transform="translate(24, 72)">
+      <rect width="32" height="32" rx="8" fill="url(#goldAccent)" />
+      <text x="44" y="22" fill="#ffffff" font-family="Inter, sans-serif" font-size="17" font-weight="800">AI E-Commerce</text>
+      <text x="228" y="21" fill="#feca57" font-family="Inter, sans-serif" font-size="11" font-weight="700">✦ TRY-ON STUDIO</text>
+    </g>
+
+    <!-- Virtual Try-On Preview Stage -->
+    <g transform="translate(26, 125)">
+      <rect width="308" height="320" rx="22" fill="#21170a" stroke="#4a3516" stroke-width="1.5" />
+      <!-- Silhouette / Garment alignment mesh -->
+      <circle cx="154" cy="84" r="28" fill="#382811" stroke="#feca57" stroke-width="2" />
+      <path d="M98 136c16-14 36-20 56-20s40 6 56 20l18 72-32 10-10-42v94h-64v-94l-10 42-32-10z" fill="#2e200d" stroke="#feca57" stroke-width="2" />
+      <line x1="70" y1="185" x2="238" y2="185" stroke="#00e676" stroke-width="1.5" stroke-dasharray="5,4" />
+      <rect x="84" y="282" width="140" height="24" rx="12" fill="#12291a" stroke="#00e676" stroke-width="1" />
+      <text x="154" y="298" text-anchor="middle" fill="#00e676" font-family="Inter, sans-serif" font-size="11" font-weight="700">✓ 97% DRAPE &amp; FIT MATCH</text>
+    </g>
+
+    <!-- AI Shopping Stylist Card -->
+    <g transform="translate(26, 464)">
+      <rect width="308" height="106" rx="18" fill="#1f1609" stroke="#3d2c12" stroke-width="1" />
+      <text x="18" y="28" fill="#feca57" font-family="Inter, sans-serif" font-size="11" font-weight="700">AI SHOPPING ASSISTANT</text>
+      <text x="18" y="52" fill="#ffffff" font-family="Inter, sans-serif" font-size="14" font-weight="700">Recommended Size: Medium</text>
+      <text x="18" y="74" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="12">Paired with 3 matching seasonal looks</text>
+    </g>
+
+    <g transform="translate(26, 586)">
+      <rect width="308" height="48" rx="14" fill="url(#goldAccent)" />
+      <text x="154" y="30" text-anchor="middle" fill="#171005" font-family="Inter, sans-serif" font-size="14" font-weight="800">INSTANT VIRTUAL TRY-ON →</text>
+    </g>
+  </g>
+
+  <!-- Right Info Cards -->
+  <g transform="translate(830, 220)">
+    <rect width="270" height="110" rx="16" fill="#1c1408" stroke="#473314" stroke-width="1.5" />
+    <text x="24" y="38" fill="#feca57" font-family="Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">GENERATIVE AI</text>
+    <text x="24" y="66" fill="#ffffff" font-family="Inter, sans-serif" font-size="16" font-weight="700"> Photorealistic Try-On</text>
+    <text x="24" y="88" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">Garment transfer &amp; pose alignment</text>
+
+    <rect y="134" width="270" height="110" rx="16" fill="#1c1408" stroke="#473314" stroke-width="1.5" />
+    <text x="24" y="172" fill="#00e676" font-family="Inter, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">CONVERSION LIFT</text>
+    <text x="24" y="200" fill="#ffffff" font-family="Inter, sans-serif" font-size="16" font-weight="700">Visual &amp; Semantic Search</text>
+    <text x="24" y="222" fill="#94a3b8" font-family="Inter, sans-serif" font-size="12">AI-assisted product discovery</text>
+  </g>
+</svg>

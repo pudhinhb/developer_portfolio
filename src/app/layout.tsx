@@ -22,9 +22,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Pudhinraj — AI & Flutter Software Engineer",
+  title: "H B Pudhinraj — Founding Engineer | Forward Deployed | Flutter & AI",
   description:
-    "Portfolio of H B Pudhinraj — AI Engineer & Flutter Developer building intelligent mobile apps, Dart SDKs, and scalable SaaS systems.",
+    "Portfolio of H B Pudhinraj — Founding Engineer, Forward Deployed Engineer, and Flutter & AI Developer turning client problems into shipped products across 10+ MVPs, iOS & Android apps, pub.dev SDKs, and AI systems.",
   icons: {
     icon: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%23120806'/%3E%3Ccircle cx='8' cy='8' r='3.4' fill='%23ff5a1f'/%3E%3C/svg%3E",
   },

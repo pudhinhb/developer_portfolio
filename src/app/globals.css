@@ -2568,6 +2568,7 @@ html.works-open .wk { display: block; }
   display: flex;
   align-items: center;
   gap: 8px;
+  max-width: calc(100vw - 24px);
   padding: 6px 12px;
   border-radius: 99px;
   background: rgba(18, 9, 8, 0.88);
@@ -2608,6 +2609,12 @@ html.works-open .wk { display: block; }
   align-items: center;
   gap: 5px;
   padding: 0 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.wk-nav-dots::-webkit-scrollbar {
+  display: none;
 }
 
 .wk-nav-dot {
@@ -3620,7 +3627,7 @@ a[href*="spline"],
 
 .ed-pin {
   position: relative;
-  height: 420vh;              /* room for 17 reveals + a settling beat */
+  height: 470vh;              /* room for 30 reveals + a settling beat */
 }
 
 .ed-stage {

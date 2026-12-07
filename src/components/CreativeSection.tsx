@@ -537,13 +537,13 @@ export default function CreativeSection({ onOpenWorks }: CreativeSectionProps) {
               <span className="s2-label s2-label--sys">FLUTTER.</span>
             </li>
             <li className="s2-label-pos s2-pos-web">
-              <span className="s2-label s2-label--web">iOS.</span>
+              <span className="s2-label s2-label--web">AGENTS.</span>
             </li>
             <li className="s2-label-pos s2-pos-api">
-              <span className="s2-label s2-label--api">ANDROID.</span>
+              <span className="s2-label s2-label--api">SAAS.</span>
             </li>
             <li className="s2-label-pos s2-pos-auto">
-              <span className="s2-label s2-label--auto">SYSTEMS.</span>
+              <span className="s2-label s2-label--auto">MOBILE.</span>
             </li>
           </ul>
         </div>
@@ -589,9 +589,9 @@ export default function CreativeSection({ onOpenWorks }: CreativeSectionProps) {
           </div>
 
           <p className="p3-corner p3-corner--l">
-            Engineering <b>Visions</b> to Reality
+            Turning <b>Client Problems</b> into Shipped Products
           </p>
-          <p className="p3-corner p3-corner--r">github.com/pudhinhb</p>
+          <p className="p3-corner p3-corner--r">pudhin.online &middot; github.com/pudhinhb</p>
 
           <div className="ab-comp">
             <span className="ab-title-mask">
@@ -731,7 +731,7 @@ export default function CreativeSection({ onOpenWorks }: CreativeSectionProps) {
 
             <div className="ab-foot">
               <span>( 03 &middot; About )</span>
-              <span>Web &middot; App &middot; Code</span>
+              <span>Founding &middot; Forward Deployed &middot; Flutter &amp; AI</span>
             </div>
           </div>
 
@@ -767,9 +767,10 @@ export default function CreativeSection({ onOpenWorks }: CreativeSectionProps) {
                   {heroContent.about.views.who.text}
                 </p>
                 <ul className="ab-tags">
-                  <li>Web</li>
-                  <li>App</li>
-                  <li>Code</li>
+                  <li>Founding Engineer</li>
+                  <li>Forward Deployed</li>
+                  <li>Flutter &amp; AI</li>
+                  <li>10+ MVPs</li>
                 </ul>
               </div>
               <div className="ab-view-media">
